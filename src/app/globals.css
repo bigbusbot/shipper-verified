@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+:root {
+  --navy: #1e3a5f;
+  --navy-dark: #152a45;
+  --orange: #f97316;
+  --orange-hover: #ea580c;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
